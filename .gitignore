@@ -1,0 +1,16 @@
+# Dataset (too large; download separately, see README)
+N-BaIoT/
+*.csv
+*.zip
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# System files
+.DS_Store
+Thumbs.db
+step1_output/dataset_step1.csv.gz

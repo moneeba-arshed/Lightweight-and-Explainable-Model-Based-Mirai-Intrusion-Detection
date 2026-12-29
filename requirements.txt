@@ -1,0 +1,8 @@
+# Replace with exact versions from your PC: run  pip freeze > requirements.txt
+numpy
+pandas
+scikit-learn
+xgboost
+shap
+matplotlib
+jupyter
